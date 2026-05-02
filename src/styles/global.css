@@ -1,0 +1,85 @@
+/* ── CodeMorph Global Styles ── */
+
+:root {
+  --bg-base:       #0d0f14;
+  --bg-panel:      #0f1118;
+  --bg-code:       #131620;
+  --bg-element:    #1a1d26;
+  --bg-hover:      #1f1e14;
+
+  --border-dim:    #252830;
+  --border-mid:    #2a2d38;
+  --border-gold:   #3a3520;
+
+  --text-primary:  #e8e2d4;
+  --text-secondary:#c8bfa8;
+  --text-muted:    #9a9488;
+  --text-dim:      #7a7565;
+  --text-faint:    #5a5548;
+  --text-ghost:    #3a3830;
+
+  --accent:        #f5c842;
+  --accent-hover:  #ffd760;
+  --accent-dim:    #1f1d0e;
+  --accent-dark:   #3a3520;
+
+  --green-code:    #c9e38a;
+  --green-correct: #28c840;
+  --red-wrong:     #ff5f57;
+
+  --font-display:  'Playfair Display', Georgia, serif;
+  --font-body:     'DM Sans', system-ui, sans-serif;
+  --font-mono:     'JetBrains Mono', 'Fira Code', monospace;
+
+  --radius-sm:     5px;
+  --radius-md:     8px;
+  --radius-lg:     10px;
+
+  --transition:    0.2s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  outline: none;
+}
+
+textarea, select, input {
+  font-family: var(--font-body);
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--border-mid); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-faint); }
+
+::selection {
+  background: var(--accent);
+  color: var(--bg-base);
+}
